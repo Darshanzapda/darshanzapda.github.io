@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darshan Zapda — Software Developer | Java Backend &amp; FinTech</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    .glass-nav {
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    @keyframes pulse-ring {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.35); }
+      50% { box-shadow: 0 0 0 8px rgba(79, 70, 229, 0); }
+    }
+    .node-active {
+      animation: pulse-ring 1.8s infinite;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 antialiased selection:bg-indigo-500/20 selection:text-indigo-600 dark:selection:text-indigo-300">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-slate-950/85 glass-nav">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#overview" class="flex items-center gap-2.5 font-semibold tracking-tight text-slate-900 dark:text-white shrink-0">
+        <span class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center shadow-sm font-bold text-xs">
+          DZ
+        </span>
+        <span id="nav-brand-name" class="text-sm sm:text-base">Darshan Zapda</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#experience" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Experience</a>
+        <a href="#architecture" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Payment Flow</a>
+        <a href="#projects" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Projects &amp; Work</a>
+        <a href="#stack" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Skills &amp; Certs</a>
+        <a href="#contact" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Contact</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-2">
+        <button id="btn-customize" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+          <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
+          <span class="hidden sm:inline">Edit Details</span>
+        </button>
+        <button id="btn-theme" type="button" aria-label="Toggle color theme" class="p-2 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+          <i id="theme-icon" data-lucide="moon" class="w-4 h-4"></i>
+        </button>
+        <button id="btn-mobile-menu" type="button" aria-label="Toggle navigation menu" class="md:hidden p-2 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+          <i data-lucide="menu" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-3 space-y-1">
+      <a href="#experience" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Experience</a>
+      <a href="#architecture" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Payment Flow</a>
+      <a href="#projects" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Projects &amp; Work</a>
+      <a href="#stack" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Skills &amp; Certs</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Contact</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-20">
+
+    <!-- Hero Section -->
+    <section id="overview" class="scroll-mt-24">
+      <div class="relative overflow-hidden rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-10 lg:p-12 shadow-sm">
+        <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-indigo-500/10 dark:bg-indigo-500/15 blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-emerald-500/10 dark:bg-emerald-500/15 blur-3xl pointer-events-none"></div>
+
+        <div class="relative z-10 grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-800/70">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              <span id="hero-badge">Java Backend &amp; FinTech · 1+ Years Experience</span>
+            </div>
+
+            <div class="space-y-3">
+              <p id="hero-name-label" class="text-sm font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                Darshan Zapda · Software Developer
+              </p>
+              <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 dark:text-white leading-tight">
+                Building reliable, low-latency <span class="text-indigo-600 dark:text-indigo-400">backend APIs &amp; payment systems</span>.
+              </h1>
+              <p id="hero-bio" class="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">
+                Software Developer in the PSP &amp; UPI product team at
+                <a href="https://www.mindgate.solutions/retail-payments/upi/" target="_blank" rel="noopener noreferrer" class="font-medium text-indigo-600 dark:text-indigo-400 underline decoration-indigo-300 dark:decoration-indigo-700 underline-offset-4 hover:decoration-indigo-500">Mindgate Solutions</a>
+                in Mumbai. Experienced with Java, Spring Boot microservices, Aerospike caching, Oracle &amp; PostgreSQL, OAuth 2.0 security, and containerized CI/CD deployments.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="#architecture" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm transition-colors">
+                <i data-lucide="workflow" class="w-4 h-4"></i>
+                Interactive Payment Flow
+              </a>
+              <a href="https://github.com/Darshanzapda" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-100 transition-colors">
+                <i data-lucide="github" class="w-4 h-4"></i>
+                GitHub
+              </a>
+              <a href="https://linkedin.com/in/darshanzapda" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-100 transition-colors">
+                <i data-lucide="linkedin" class="w-4 h-4"></i>
+                LinkedIn
+              </a>
+              <button id="btn-hero-customize" type="button" class="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
+                <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                Edit Info
+              </button>
+            </div>
+          </div>
+
+          <!-- Profile Summary Card -->
+          <div class="lg:col-span-4">
+            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-950/70 p-5 space-y-4">
+              <div class="flex items-center gap-3.5">
+                <div class="w-12 h-12 rounded-2xl bg-indigo-600 text-white flex items-center justify-center shrink-0 font-bold text-base shadow-sm">
+                  DZ
+                </div>
+                <div class="min-w-0">
+                  <div id="card-name" class="font-semibold text-slate-900 dark:text-white truncate">Darshan Zapda</div>
+                  <div id="card-role" class="text-xs text-slate-500 dark:text-slate-400 truncate">Java Backend &amp; Microservices</div>
+                </div>
+              </div>
+              <div class="border-t border-slate-200 dark:border-slate-800 pt-4 space-y-2.5 text-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-slate-500 dark:text-slate-400">Company</span>
+                  <span class="font-medium text-slate-900 dark:text-slate-100">Mindgate Solutions</span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-slate-500 dark:text-slate-400">Experience</span>
+                  <span class="font-medium text-slate-900 dark:text-slate-100">1+ Years (May 2025–Present)</span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-slate-500 dark:text-slate-400">Domain</span>
+                  <span class="font-medium text-slate-900 dark:text-slate-100">PSP / UPI Payment Switch</span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-slate-500 dark:text-slate-400">Location</span>
+                  <span id="card-location" class="font-medium text-slate-900 dark:text-slate-100">Mumbai, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Highlight Cards -->
+        <div class="relative z-10 grid grid-cols-2 lg:grid-cols-4 gap-4 mt-8 pt-8 border-t border-slate-200 dark:border-slate-800">
+          <div class="rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/70 p-4">
+            <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Experience</div>
+            <div class="mt-1 text-lg sm:text-xl font-bold text-slate-900 dark:text-white">1+ Years</div>
+            <div class="mt-0.5 text-xs text-slate-600 dark:text-slate-300">FinTech &amp; Payment APIs</div>
+          </div>
+          <div class="rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/70 p-4">
+            <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Backend &amp; Security</div>
+            <div class="mt-1 text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Java · Spring Boot</div>
+            <div class="mt-0.5 text-xs text-slate-600 dark:text-slate-300">Microservices &amp; OAuth 2.0</div>
+          </div>
+          <div class="rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/70 p-4">
+            <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Data &amp; Caching</div>
+            <div class="mt-1 text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Aerospike · PostgreSQL</div>
+            <div class="mt-0.5 text-xs text-slate-600 dark:text-slate-300">Oracle, MySQL &amp; In-Memory Cache</div>
+          </div>
+          <div class="rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/70 p-4">
+            <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Cloud &amp; DevOps</div>
+            <div class="mt-1 text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Docker · Kubernetes</div>
+            <div class="mt-0.5 text-xs text-slate-600 dark:text-slate-300">GitLab CI/CD &amp; OCI Certified</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="scroll-mt-24 space-y-6">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Experience &amp; Education</h2>
+        <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 mt-1">Production payment switch engineering and computer engineering foundation.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-6">
+        <!-- Experience Card -->
+        <div class="lg:col-span-8 rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-sm space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-slate-200 dark:border-slate-800">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-indigo-50 dark:bg-indigo-950/70 border border-indigo-200 dark:border-indigo-800 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0">
+                <i data-lucide="landmark" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Software Developer — PSP &amp; UPI Product Team</h3>
+                <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 mt-1 text-sm text-slate-600 dark:text-slate-300">
+                  <a href="https://www.mindgate.solutions/retail-payments/upi/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 dark:text-indigo-400 hover:underline inline-flex items-center gap-1">
+                    Mindgate Solutions
+                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <span class="text-slate-300 dark:text-slate-700">•</span>
+                  <span>Mumbai, India</span>
+                </div>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1.5 self-start sm:self-center px-3.5 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 shrink-0">
+              <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+              May 2025 – Present (1+ Yr)
+            </span>
+          </div>
+
+          <ul class="space-y-3 text-sm text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-5 h-5 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5"></i>
+              <span>Develop and enhance <strong>Java and Spring Boot</strong> backend APIs for an enterprise UPI payment switch platform, contributing to the PSP domain and payment processing workflows.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-5 h-5 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5"></i>
+              <span>Design and refine <strong>REST APIs</strong>, including payload validation, request/response mapping, structured error handling, and cross-system integration flows.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-5 h-5 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5"></i>
+              <span>Implement <strong>Aerospike</strong> in-memory caching to reduce repeated database calls and improve transaction-data retrieval performance.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-5 h-5 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5"></i>
+              <span>Work with <strong>Oracle and PostgreSQL</strong> databases, contribute to microservices-based backend components, and support app, implementation, and partner teams during <strong>SIT/UAT validation</strong>.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Education Card -->
+        <div class="lg:col-span-4 rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-sm flex flex-col justify-between space-y-6">
+          <div class="space-y-5">
+            <div class="flex items-center gap-2.5">
+              <i data-lucide="graduation-cap" class="w-5 h-5 text-indigo-600 dark:text-indigo-400"></i>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white">Education</h3>
+            </div>
+
+            <div class="space-y-4">
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/70 space-y-1">
+                <div class="text-xs font-semibold text-indigo-600 dark:text-indigo-400">2021 – 2024</div>
+                <div class="font-bold text-sm text-slate-900 dark:text-white">B.Tech, Computer Engineering</div>
+                <div class="text-xs text-slate-600 dark:text-slate-300">Charotar University of Science and Technology (CHARUSAT)</div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/70 space-y-1">
+                <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">2018 – 2021</div>
+                <div class="font-bold text-sm text-slate-900 dark:text-white">Diploma, Computer Engineering</div>
+                <div class="text-xs text-slate-600 dark:text-slate-300">Atmiya Institute of Technology and Science</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Real-Time Payment Switch & PSP API Flow -->
+    <section id="architecture" class="scroll-mt-24 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Interactive Real-Time Payment Switch Flow</h2>
+          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 mt-1">
+            Visualizing the standard UPI / PSP transaction lifecycle and how my backend stack powers the PSP layer.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="btn-flow-prev" type="button" class="px-3 py-2 rounded-xl text-xs font-semibold border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+            Prev
+          </button>
+          <button id="btn-flow-play" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-indigo-600 hover:bg-indigo-700 text-white transition-colors">
+            <i id="play-icon" data-lucide="play" class="w-3.5 h-3.5"></i>
+            <span id="play-label">Auto Play</span>
+          </button>
+          <button id="btn-flow-next" type="button" class="px-3 py-2 rounded-xl text-xs font-semibold border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+            Next
+          </button>
+        </div>
+      </div>
+
+      <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-8 shadow-sm space-y-6">
+        <!-- Step Selector Pills -->
+        <div id="flow-steps" class="flex flex-wrap gap-2"></div>
+
+        <div class="grid lg:grid-cols-12 gap-6 items-stretch">
+          <!-- Interactive Visual Switch Diagram -->
+          <div class="lg:col-span-7 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/90 dark:bg-slate-950/80 p-4 sm:p-6 flex flex-col justify-between">
+            <div class="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 mb-4">
+              <span class="font-semibold uppercase tracking-wider">Payment Switch Topology</span>
+              <span>Click any node to inspect</span>
+            </div>
+
+            <!-- 3x3 Grid Diagram matching the UPI/NPCI Switch Topology -->
+            <div class="grid grid-cols-3 gap-3 sm:gap-4 items-center justify-items-center my-auto py-2">
+              <!-- Row 1: Remitter Bank -->
+              <div></div>
+              <button type="button" data-node="remitter" class="diagram-node w-full max-w-[155px] p-3 rounded-2xl border text-center transition-all">
+                <div class="mx-auto w-8 h-8 rounded-xl bg-sky-100 dark:bg-sky-950 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-1.5">
+                  <i data-lucide="building-2" class="w-4 h-4"></i>
+                </div>
+                <div class="text-xs font-bold">Remitter Bank</div>
+                <div class="text-[11px] opacity-75">Debits Payer</div>
+              </button>
+              <div></div>
+
+              <!-- Row 2: Payer PSP <-> UPI/NPCI Switch <-> Payee PSP -->
+              <button type="button" data-node="payer_psp" class="diagram-node w-full max-w-[155px] p-3 rounded-2xl border text-center transition-all">
+                <div class="mx-auto w-8 h-8 rounded-xl bg-indigo-100 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 flex items-center justify-center mb-1.5">
+                  <i data-lucide="server" class="w-4 h-4"></i>
+                </div>
+                <div class="text-xs font-bold">Payer PSP</div>
+                <div class="text-[11px] opacity-75">Java · Spring Boot</div>
+              </button>
+
+              <button type="button" data-node="switch" class="diagram-node w-full max-w-[155px] p-3 rounded-2xl border text-center transition-all">
+                <div class="mx-auto w-8 h-8 rounded-xl bg-amber-100 dark:bg-amber-950 text-amber-600 dark:text-amber-400 flex items-center justify-center mb-1.5">
+                  <i data-lucide="arrow-left-right" class="w-4 h-4"></i>
+                </div>
+                <div class="text-xs font-bold">UPI / NPCI Switch</div>
+                <div class="text-[11px] opacity-75">Central Router</div>
+              </button>
+
+              <button type="button" data-node="payee_psp" class="diagram-node w-full max-w-[155px] p-3 rounded-2xl border text-center transition-all">
+                <div class="mx-auto w-8 h-8 rounded-xl bg-indigo-100 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 flex items-center justify-center mb-1.5">
+                  <i data-lucide="shield-check" class="w-4 h-4"></i>
+                </div>
+                <div class="text-xs font-bold">Payee PSP</div>
+                <div class="text-[11px] opacity-75">VPA Resolution</div>
+              </button>
+
+              <!-- Row 3: Mobile App & Beneficiary Bank -->
+              <button type="button" data-node="app" class="diagram-node w-full max-w-[155px] p-3 rounded-2xl border text-center transition-all">
+                <div class="mx-auto w-8 h-8 rounded-xl bg-emerald-100 dark:bg-emerald-950 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-1.5">
+                  <i data-lucide="smartphone" class="w-4 h-4"></i>
+                </div>
+                <div class="text-xs font-bold">Mobile App</div>
+                <div class="text-[11px] opacity-75">Initiates &amp; Views Status</div>
+              </button>
+
+              <button type="button" data-node="beneficiary" class="diagram-node w-full max-w-[155px] p-3 rounded-2xl border text-center transition-all">
+                <div class="mx-auto w-8 h-8 rounded-xl bg-sky-100 dark:bg-sky-950 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-1.5">
+                  <i data-lucide="landmark" class="w-4 h-4"></i>
+                </div>
+                <div class="text-xs font-bold">Beneficiary Bank</div>
+                <div class="text-[11px] opacity-75">Credits Payee</div>
+              </button>
+
+              <div class="hidden sm:flex flex-col items-center justify-center text-center p-2 rounded-xl border border-dashed border-slate-300 dark:border-slate-700 text-[11px] text-slate-500 dark:text-slate-400">
+                <span class="font-semibold text-slate-700 dark:text-slate-200">PSP Data Layer</span>
+                <span>Aerospike + Oracle / PostgreSQL</span>
+              </div>
+            </div>
+
+            <div id="flow-path-banner" class="mt-4 px-3.5 py-2.5 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200/70 dark:border-indigo-800/70 text-xs font-medium text-indigo-800 dark:text-indigo-200 flex items-center gap-2">
+              <i data-lucide="activity" class="w-4 h-4 shrink-0"></i>
+              <span id="flow-path-text"></span>
+            </div>
+          </div>
+
+          <!-- Step Details & Backend Engineering Lens -->
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <div class="rounded-2xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 p-5 flex-1 space-y-3">
+              <div id="flow-detail-tag" class="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300"></div>
+              <h3 id="flow-detail-title" class="text-lg font-bold text-slate-900 dark:text-white"></h3>
+              <p id="flow-detail-desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed"></p>
+              <div id="flow-detail-bullets" class="space-y-2 pt-1 text-xs sm:text-sm text-slate-700 dark:text-slate-300"></div>
+            </div>
+
+            <div class="rounded-2xl bg-slate-900 dark:bg-slate-950 border border-slate-800 p-4 text-slate-100 font-mono text-xs space-y-2">
+              <div class="flex items-center justify-between text-slate-400 border-b border-slate-800 pb-2">
+                <span id="flow-code-label">PSP Backend Responsibility</span>
+                <span class="px-2 py-0.5 rounded bg-slate-800 text-emerald-400">Stack</span>
+              </div>
+              <pre id="flow-code-block" class="leading-relaxed whitespace-pre-wrap break-words text-emerald-300"></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects & Engineering Focus Areas -->
+    <section id="projects" class="scroll-mt-24 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Projects &amp; Engineering Work</h2>
+          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 mt-1">Filter across API development, data/caching, deployment, and personal builds.</p>
+        </div>
+
+        <div id="project-filters" class="flex flex-wrap gap-2">
+          <button type="button" data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium transition-colors">All</button>
+          <button type="button" data-filter="api" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium transition-colors">API &amp; Security</button>
+          <button type="button" data-filter="data" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium transition-colors">Data &amp; Caching</button>
+          <button type="button" data-filter="deploy" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium transition-colors">DevOps &amp; Apps</button>
+        </div>
+      </div>
+
+      <div id="project-grid" class="grid md:grid-cols-2 gap-6"></div>
+    </section>
+
+    <!-- Skills & Certifications -->
+    <section id="stack" class="scroll-mt-24 space-y-8">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Technical Skills &amp; Certifications</h2>
+        <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 mt-1">Verified technologies and industry certifications.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-4">
+          <div class="flex items-center gap-2.5 font-semibold text-slate-900 dark:text-white">
+            <i data-lucide="cpu" class="w-5 h-5 text-indigo-600 dark:text-indigo-400"></i>
+            <span>Backend &amp; APIs</span>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-medium">
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">Java</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">Spring Boot</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">REST APIs</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">Microservices</span>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-4">
+          <div class="flex items-center gap-2.5 font-semibold text-slate-900 dark:text-white">
+            <i data-lucide="database" class="w-5 h-5 text-emerald-600 dark:text-emerald-400"></i>
+            <span>Databases &amp; Caching</span>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-medium">
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">Aerospike</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">PostgreSQL</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">Oracle</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">MySQL</span>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-4">
+          <div class="flex items-center gap-2.5 font-semibold text-slate-900 dark:text-white">
+            <i data-lucide="lock" class="w-5 h-5 text-amber-600 dark:text-amber-400"></i>
+            <span>Security &amp; Payments</span>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-medium">
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">OAuth 2.0</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">AuthN &amp; AuthZ</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">Cryptographic Keys</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">UPI &amp; PSP</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">Merchant Payments</span>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-4">
+          <div class="flex items-center gap-2.5 font-semibold text-slate-900 dark:text-white">
+            <i data-lucide="rocket" class="w-5 h-5 text-sky-600 dark:text-sky-400"></i>
+            <span>DevOps &amp; Deployment</span>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-medium">
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">Docker</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">Kubernetes</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">GitLab CI/CD</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">JFrog Artifactory</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">Git</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications Grid -->
+      <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-sm space-y-4">
+        <div class="flex items-center gap-2.5">
+          <i data-lucide="award" class="w-5 h-5 text-indigo-600 dark:text-indigo-400"></i>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white">Certifications</h3>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3.5 text-sm">
+          <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/70">
+            <i data-lucide="badge-check" class="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
+            <span class="font-medium text-slate-800 dark:text-slate-200">Oracle Cloud Infrastructure 2025 Certified Developer Professional</span>
+          </div>
+          <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/70">
+            <i data-lucide="badge-check" class="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
+            <span class="font-medium text-slate-800 dark:text-slate-200">Oracle Cloud Infrastructure 2025 Certified DevOps Professional</span>
+          </div>
+          <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/70">
+            <i data-lucide="badge-check" class="w-5 h-5 text-indigo-600 dark:text-indigo-400 shrink-0"></i>
+            <span class="font-medium text-slate-800 dark:text-slate-200">Apache Kafka Administration – Confluent</span>
+          </div>
+          <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/70">
+            <i data-lucide="badge-check" class="w-5 h-5 text-sky-600 dark:text-sky-400 shrink-0"></i>
+            <span class="font-medium text-slate-800 dark:text-slate-200">Azure Fundamentals – Microsoft</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="scroll-mt-24">
+      <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-10 shadow-sm grid lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-5 space-y-5">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Let's Connect</h2>
+            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 mt-1.5">
+              Open to backend Java/Spring Boot engineering roles, FinTech payment systems, and distributed API opportunities.
+            </p>
+          </div>
+
+          <div class="space-y-3 text-sm">
+            <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/70">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <i data-lucide="mail" class="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0"></i>
+                <a id="contact-email-link" href="mailto:darshanrzapda@gmail.com" class="truncate text-slate-700 dark:text-slate-200 hover:underline">
+                  <span id="contact-email">darshanrzapda@gmail.com</span>
+                </a>
+              </div>
+              <button id="btn-copy-email" type="button" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline shrink-0">Copy</button>
+            </div>
+
+            <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/70">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <i data-lucide="phone" class="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0"></i>
+                <span id="contact-phone" class="truncate text-slate-700 dark:text-slate-200">+91 9601450019</span>
+              </div>
+            </div>
+
+            <a id="contact-github-link" href="https://github.com/Darshanzapda" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-3 p-3 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/70 hover:border-indigo-400 dark:hover:border-indigo-600 transition-colors">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <i data-lucide="github" class="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0"></i>
+                <span id="contact-github" class="truncate text-slate-700 dark:text-slate-200">github.com/Darshanzapda</span>
+              </div>
+              <i data-lucide="external-link" class="w-3.5 h-3.5 text-slate-400 shrink-0"></i>
+            </a>
+
+            <a id="contact-linkedin-link" href="https://linkedin.com/in/darshanzapda" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-3 p-3 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/70 hover:border-indigo-400 dark:hover:border-indigo-600 transition-colors">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <i data-lucide="linkedin" class="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0"></i>
+                <span id="contact-linkedin" class="truncate text-slate-700 dark:text-slate-200">linkedin.com/in/darshanzapda</span>
+              </div>
+              <i data-lucide="external-link" class="w-3.5 h-3.5 text-slate-400 shrink-0"></i>
+            </a>
+          </div>
+        </div>
+
+        <form id="contact-form" class="lg:col-span-7 space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="msg-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Your Name</label>
+              <input id="msg-name" type="text" required placeholder="Alex Rivera" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            </div>
+            <div>
+              <label for="msg-email" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Your Email</label>
+              <input id="msg-email" type="email" required placeholder="alex@company.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            </div>
+          </div>
+          <div>
+            <label for="msg-body" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Message</label>
+            <textarea id="msg-body" rows="4" required placeholder="Share details about the role, backend team, or project..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+          </div>
+          <div class="flex items-center justify-between gap-4">
+            <span class="text-xs text-slate-500 dark:text-slate-400">Messages are delivered directly to darshanrzapda@gmail.com via EmailJS.</span>
+            <button id="btn-send-msg" type="submit" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold bg-indigo-600 hover:bg-indigo-700 disabled:opacity-60 text-white shadow-sm transition-colors">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              Send Message
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-8 mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+      <div id="footer-copy">Darshan Zapda · Software Developer (Mumbai, India)</div>
+      <a href="https://www.mindgate.solutions/retail-payments/upi/" target="_blank" rel="noopener noreferrer" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
+        Mindgate Solutions UPI Platform
+      </a>
+    </div>
+  </footer>
+
+  <!-- Customize Profile Modal -->
+  <div id="customize-modal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-lg rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 shadow-xl space-y-5">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white">Edit Portfolio Details</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Customize how your name, location, and links appear in this browser.</p>
+        </div>
+        <button id="btn-close-modal" type="button" aria-label="Close modal" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <form id="customize-form" class="space-y-3.5 text-sm">
+        <div>
+          <label for="input-name" class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Full Name</label>
+          <input id="input-name" type="text" placeholder="Darshan Zapda" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label for="input-location" class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Location</label>
+            <input id="input-location" type="text" placeholder="Mumbai, India" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <div>
+            <label for="input-email" class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Email</label>
+            <input id="input-email" type="email" placeholder="darshanrzapda@gmail.com" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label for="input-github" class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">GitHub</label>
+            <input id="input-github" type="text" placeholder="github.com/Darshanzapda" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <div>
+            <label for="input-linkedin" class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">LinkedIn</label>
+            <input id="input-linkedin" type="text" placeholder="linkedin.com/in/darshanzapda" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-3 border-t border-slate-200 dark:border-slate-800">
+          <button id="btn-reset-profile" type="button" class="text-xs font-medium text-slate-500 hover:text-rose-600 dark:hover:text-rose-400">Reset Defaults</button>
+          <div class="flex items-center gap-2">
+            <button id="btn-cancel-modal" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800">Cancel</button>
+            <button type="submit" class="px-4 py-2 rounded-xl text-xs font-semibold bg-indigo-600 hover:bg-indigo-700 text-white">Save Changes</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 max-w-sm rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-3 text-sm font-medium shadow-lg flex items-center gap-2.5">
+    <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 dark:text-emerald-600 shrink-0"></i>
+    <span id="toast-text">Saved</span>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'darshan_portfolio_v2';
+
+      const defaultProfile = {
+        name: 'Darshan Zapda',
+        location: 'Mumbai, India',
+        email: 'darshanrzapda@gmail.com',
+        github: 'github.com/Darshanzapda',
+        linkedin: 'linkedin.com/in/darshanzapda'
+      };
+
+      const flowStages = [
+        {
+          shortLabel: '1. Initiate',
+          activeNodes: ['app', 'payer_psp'],
+          pathText: 'Mobile App → Payer PSP: Enter amount & Payee VPA, initiate authenticated API request',
+          tag: 'Step 01 · Client to Payer PSP',
+          title: 'Payment Initiation & OAuth 2.0 Security',
+          desc: 'The mobile app sends the payment request (amount + Payee VPA) to the Payer PSP backend. The PSP validates OAuth 2.0 tokens, cryptographic signatures, and request schemas.',
+          bullets: [
+            'OAuth 2.0 token & authorization checks at the API gateway',
+            'Cryptographic key verification and payload validation',
+            'Java & Spring Boot REST controller handles the ingress request'
+          ],
+          codeLabel: 'PSP Ingress Layer',
+          code: 'Java + Spring Boot REST API\nOAuth 2.0 / AuthN & AuthZ\nRequest Schema & Error Mapping'
+        },
+        {
+          shortLabel: '2. Cache & Route',
+          activeNodes: ['payer_psp', 'switch'],
+          pathText: 'Payer PSP → UPI / NPCI Switch: Cache active session in Aerospike & dispatch to switch',
+          tag: 'Step 02 · Payer PSP to Central Switch',
+          title: 'Aerospike Fast-Path & Switch Dispatch',
+          desc: 'Before forwarding to the UPI/NPCI switch, the Payer PSP stores active transaction state in Aerospike in-memory cache to avoid repeated database reads and speed up lookups.',
+          bullets: [
+            'Aerospike in-memory caching for low-latency state & deduplication',
+            'Microservices orchestrate request mapping to switch format',
+            'Resilient timeout and error-handling flows'
+          ],
+          codeLabel: 'PSP Caching & Orchestration',
+          code: 'Aerospike In-Memory Cache\nSpring Boot Microservices\nUPI Switch Request Mapping'
+        },
+        {
+          shortLabel: '3. Resolve VPA',
+          activeNodes: ['switch', 'payee_psp'],
+          pathText: 'UPI / NPCI Switch ↔ Payee PSP: Address resolution, authorization & account details',
+          tag: 'Step 03 · Switch to Payee PSP',
+          title: 'Address Resolution & Account Verification',
+          desc: 'The central switch routes the request to the Payee PSP to resolve the Payee VPA, verify authorization, and return the beneficiary account details.',
+          bullets: [
+            'Payee PSP validates VPA and resolves beneficiary account metadata',
+            'Returns verified account details back to the central switch',
+            'Cross-team API integration & SIT/UAT verified contracts'
+          ],
+          codeLabel: 'Payee PSP Integration',
+          code: 'VPA Resolution & AuthZ\nPartner / Switch API Contract\nSIT & UAT Validated Flows'
+        },
+        {
+          shortLabel: '4. Debit & Credit',
+          activeNodes: ['switch', 'remitter', 'beneficiary'],
+          pathText: 'UPI / NPCI Switch ↔ Remitter Bank & Beneficiary Bank: Debit payer account & credit payee',
+          tag: 'Step 04 · Bank Settlement Legs',
+          title: 'Remitter Debit & Beneficiary Credit',
+          desc: 'The switch coordinates the debit leg with the Remitter Bank and the credit leg with the Beneficiary Bank, receiving settlement confirmation statuses from both.',
+          bullets: [
+            'Remitter Bank debits payer account and returns debit status',
+            'Beneficiary Bank credits payee account and returns credit status',
+            'Switch aggregates bank responses for final transaction outcome'
+          ],
+          codeLabel: 'Settlement Status Flow',
+          code: 'Remitter Bank → Debit Confirmed\nBeneficiary Bank → Credit Confirmed\nSwitch → Aggregate Status'
+        },
+        {
+          shortLabel: '5. Persist & Return',
+          activeNodes: ['switch', 'payer_psp', 'app'],
+          pathText: 'UPI / NPCI Switch → Payer PSP → Mobile App: Persist in Oracle/PostgreSQL & return final status',
+          tag: 'Step 05 · Persistence & Response',
+          title: 'Oracle / PostgreSQL Persistence & Status Response',
+          desc: 'The Payer PSP receives the final status from the switch, updates Aerospike cache and persists the transaction record in Oracle / PostgreSQL, and returns the status to the Mobile App.',
+          bullets: [
+            'Transaction records & audit logs persisted in Oracle / PostgreSQL',
+            'Aerospike cache updated for fast status-check APIs',
+            'Packaged & deployed via Docker, Kubernetes, and GitLab CI/CD'
+          ],
+          codeLabel: 'Storage & Deployment',
+          code: 'Oracle & PostgreSQL Databases\nDocker + Kubernetes + JFrog\nGitLab CI/CD Release Pipeline'
+        }
+      ];
+
+      const modules = [
+        {
+          id: 'mod-psp-api',
+          category: 'api',
+          badge: 'Work · Mindgate Solutions',
+          title: 'Enterprise UPI & PSP Backend APIs',
+          summary: 'Developed and enhanced Java and Spring Boot REST APIs for an enterprise UPI payment switch platform, covering validation, request/response mapping, error handling, and SIT/UAT integration.',
+          tags: ['Java', 'Spring Boot', 'REST APIs', 'UPI / PSP']
+        },
+        {
+          id: 'mod-security',
+          category: 'api',
+          badge: 'Security & Auth',
+          title: 'OAuth 2.0, AuthN/AuthZ & Cryptographic Keys',
+          summary: 'Applied authentication, authorization, and cryptographic key practices across backend payment APIs to protect sensitive transaction workflows.',
+          tags: ['OAuth 2.0', 'AuthN / AuthZ', 'Cryptographic Keys']
+        },
+        {
+          id: 'mod-aerospike',
+          category: 'data',
+          badge: 'Performance · Caching',
+          title: 'Aerospike In-Memory Caching Layer',
+          summary: 'Implemented Aerospike in-memory caching to reduce repeated relational database calls and accelerate transaction-data retrieval in high-throughput payment paths.',
+          tags: ['Aerospike', 'In-Memory Cache', 'Low Latency']
+        },
+        {
+          id: 'mod-databases',
+          category: 'data',
+          badge: 'Persistence · SQL',
+          title: 'Oracle & PostgreSQL Database Engineering',
+          summary: 'Worked across Oracle and PostgreSQL databases to support microservices-based backend components, transactional consistency, and reliable payment data retrieval.',
+          tags: ['Oracle', 'PostgreSQL', 'MySQL', 'Microservices']
+        },
+        {
+          id: 'mod-devops',
+          category: 'deploy',
+          badge: 'DevOps · Deployment',
+          title: 'Containerized CI/CD & Cloud Deployment',
+          summary: 'Hands-on with Docker, Kubernetes, GitLab, JFrog Artifactory, and CI/CD workflows, backed by Oracle Cloud Infrastructure Developer & DevOps Professional certifications.',
+          tags: ['Docker', 'Kubernetes', 'GitLab CI/CD', 'JFrog Artifactory']
+        },
+        {
+          id: 'mod-daalgo',
+          category: 'deploy',
+          badge: 'Project · Android / Java',
+          title: 'Da-Algo — DSA Visualization App',
+          summary: 'Developed an Android application using Java to help students learn data structures and algorithms through animated visualizations and interactive references.',
+          tags: ['Java', 'Android', 'Data Structures', 'Algorithms']
+        }
+      ];
+
+      let state = {
+        profile: { ...defaultProfile },
+        activeStep: 0,
+        activeFilter: 'all',
+        dark: false,
+        playing: false
+      };
+
+      let playTimer = null;
+
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (parsed && parsed.profile) {
+            state.profile = { ...defaultProfile, ...parsed.profile };
+          }
+          if (typeof parsed.dark === 'boolean') {
+            state.dark = parsed.dark;
+          }
+        }
+      } catch (e) {}
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            profile: state.profile,
+            dark: state.dark
+          }));
+        } catch (e) {}
+      }
+
+      function showToast(message) {
+        const toast = document.getElementById('toast');
+        const toastText = document.getElementById('toast-text');
+        toastText.textContent = message;
+        toast.classList.remove('hidden');
+        clearTimeout(showToast._timer);
+        showToast._timer = setTimeout(() => {
+          toast.classList.add('hidden');
+        }, 2800);
+      }
+
+      function applyTheme() {
+        const root = document.documentElement;
+        const icon = document.getElementById('theme-icon');
+        if (state.dark) {
+          root.classList.add('dark');
+          icon.setAttribute('data-lucide', 'sun');
+        } else {
+          root.classList.remove('dark');
+          icon.setAttribute('data-lucide', 'moon');
+        }
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      function normalizeUrl(val) {
+        if (!val) return '#';
+        return val.startsWith('http://') || val.startsWith('https://') ? val : 'https://' + val;
+      }
+
+      function renderProfile() {
+        const p = state.profile;
+        const displayName = p.name && p.name.trim() ? p.name.trim() : defaultProfile.name;
+
+        document.getElementById('nav-brand-name').textContent = displayName;
+        document.getElementById('hero-name-label').textContent = displayName + ' · Software Developer';
+        document.getElementById('card-name').textContent = displayName;
+        document.getElementById('card-location').textContent = p.location || defaultProfile.location;
+
+        const emailVal = p.email || defaultProfile.email;
+        document.getElementById('contact-email').textContent = emailVal;
+        document.getElementById('contact-email-link').href = 'mailto:' + emailVal;
+
+        const githubVal = p.github || defaultProfile.github;
+        document.getElementById('contact-github').textContent = githubVal;
+        document.getElementById('contact-github-link').href = normalizeUrl(githubVal);
+
+        const linkedinVal = p.linkedin || defaultProfile.linkedin;
+        document.getElementById('contact-linkedin').textContent = linkedinVal;
+        document.getElementById('contact-linkedin-link').href = normalizeUrl(linkedinVal);
+
+        document.getElementById('footer-copy').textContent = displayName + ' · Software Developer (' + (p.location || defaultProfile.location) + ')';
+      }
+
+      function renderFlow() {
+        const stage = flowStages[state.activeStep];
+
+        // Step pills
+        const stepsContainer = document.getElementById('flow-steps');
+        stepsContainer.innerHTML = '';
+        flowStages.forEach((s, idx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('data-step', String(idx));
+          const active = idx === state.activeStep;
+          btn.className = active
+            ? 'flow-step-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-indigo-600 text-white shadow-sm transition-colors'
+            : 'flow-step-btn px-3.5 py-2 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors';
+          btn.textContent = s.shortLabel;
+          stepsContainer.appendChild(btn);
+        });
+
+        // Diagram node highlights
+        document.querySelectorAll('.diagram-node').forEach((nodeEl) => {
+          const nodeKey = nodeEl.getAttribute('data-node');
+          const isActive = stage.activeNodes.includes(nodeKey);
+          if (isActive) {
+            nodeEl.className = 'diagram-node node-active w-full max-w-[155px] p-3 rounded-2xl border-2 border-indigo-600 dark:border-indigo-400 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-center shadow-md transition-all';
+          } else {
+            nodeEl.className = 'diagram-node w-full max-w-[155px] p-3 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/60 text-slate-500 dark:text-slate-400 text-center opacity-70 hover:opacity-100 transition-all';
+          }
+        });
+
+        document.getElementById('flow-path-text').textContent = stage.pathText;
+        document.getElementById('flow-detail-tag').textContent = stage.tag;
+        document.getElementById('flow-detail-title').textContent = stage.title;
+        document.getElementById('flow-detail-desc').textContent = stage.desc;
+        document.getElementById('flow-code-label').textContent = stage.codeLabel;
+        document.getElementById('flow-code-block').textContent = stage.code;
+
+        const bulletsEl = document.getElementById('flow-detail-bullets');
+        bulletsEl.innerHTML = '';
+        stage.bullets.forEach((b) => {
+          const row = document.createElement('div');
+          row.className = 'flex items-start gap-2';
+          row.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-indigo-500 mt-1.5 shrink-0"></span><span></span>';
+          row.querySelector('span:last-child').textContent = b;
+          bulletsEl.appendChild(row);
+        });
+      }
+
+      function stopAutoPlay() {
+        state.playing = false;
+        clearInterval(playTimer);
+        playTimer = null;
+        document.getElementById('play-label').textContent = 'Auto Play';
+        document.getElementById('play-icon').setAttribute('data-lucide', 'play');
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      function toggleAutoPlay() {
+        if (state.playing) {
+          stopAutoPlay();
+          return;
+        }
+        state.playing = true;
+        document.getElementById('play-label').textContent = 'Pause';
+        document.getElementById('play-icon').setAttribute('data-lucide', 'pause');
+        if (window.lucide) window.lucide.createIcons();
+        playTimer = setInterval(() => {
+          state.activeStep = (state.activeStep + 1) % flowStages.length;
+          renderFlow();
+        }, 2800);
+      }
+
+      function renderModules() {
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach((btn) => {
+          const active = btn.getAttribute('data-filter') === state.activeFilter;
+          btn.className = active
+            ? 'filter-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-indigo-600 text-white transition-colors'
+            : 'filter-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors';
+        });
+
+        const grid = document.getElementById('project-grid');
+        grid.innerHTML = '';
+        const visible = modules.filter((m) => state.activeFilter === 'all' || m.category === state.activeFilter);
+
+        visible.forEach((mod) => {
+          const card = document.createElement('article');
+          card.className = 'rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-sm flex flex-col justify-between gap-4 hover:border-indigo-300 dark:hover:border-indigo-700 transition-colors';
+
+          const tagsHtml = mod.tags
+            .map((t) => `<span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">${t}</span>`)
+            .join('');
+
+          card.innerHTML = `
+            <div class="space-y-3">
+              <span class="inline-block px-2.5 py-1 rounded-md text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300">${mod.badge}</span>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white">${mod.title}</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${mod.summary}</p>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">${tagsHtml}</div>
+          `;
+          grid.appendChild(card);
+        });
+      }
+
+      function openModal() {
+        document.getElementById('input-name').value = state.profile.name;
+        document.getElementById('input-location').value = state.profile.location;
+        document.getElementById('input-email').value = state.profile.email;
+        document.getElementById('input-github').value = state.profile.github;
+        document.getElementById('input-linkedin').value = state.profile.linkedin;
+        document.getElementById('customize-modal').classList.remove('hidden');
+      }
+
+      function closeModal() {
+        document.getElementById('customize-modal').classList.add('hidden');
+      }
+
+      // Event Listeners
+      document.getElementById('btn-theme').addEventListener('click', () => {
+        state.dark = !state.dark;
+        saveState();
+        applyTheme();
+      });
+
+      document.getElementById('btn-mobile-menu').addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.toggle('hidden');
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          document.getElementById('mobile-menu').classList.add('hidden');
+        });
+      });
+
+      document.getElementById('flow-steps').addEventListener('click', (e) => {
+        const btn = e.target.closest('.flow-step-btn');
+        if (!btn) return;
+        stopAutoPlay();
+        state.activeStep = Number(btn.getAttribute('data-step')) || 0;
+        renderFlow();
+      });
+
+      document.querySelectorAll('.diagram-node').forEach((nodeEl) => {
+        nodeEl.addEventListener('click', () => {
+          stopAutoPlay();
+          const key = nodeEl.getAttribute('data-node');
+          const matchIdx = flowStages.findIndex((s) => s.activeNodes.includes(key));
+          if (matchIdx !== -1) {
+            state.activeStep = matchIdx;
+            renderFlow();
+          }
+        });
+      });
+
+      document.getElementById('btn-flow-prev').addEventListener('click', () => {
+        stopAutoPlay();
+        state.activeStep = (state.activeStep - 1 + flowStages.length) % flowStages.length;
+        renderFlow();
+      });
+
+      document.getElementById('btn-flow-next').addEventListener('click', () => {
+        stopAutoPlay();
+        state.activeStep = (state.activeStep + 1) % flowStages.length;
+        renderFlow();
+      });
+
+      document.getElementById('btn-flow-play').addEventListener('click', toggleAutoPlay);
+
+      document.getElementById('project-filters').addEventListener('click', (e) => {
+        const btn = e.target.closest('.filter-btn');
+        if (!btn) return;
+        state.activeFilter = btn.getAttribute('data-filter') || 'all';
+        renderModules();
+      });
+
+      document.getElementById('btn-customize').addEventListener('click', openModal);
+      document.getElementById('btn-hero-customize').addEventListener('click', openModal);
+      document.getElementById('btn-close-modal').addEventListener('click', closeModal);
+      document.getElementById('btn-cancel-modal').addEventListener('click', closeModal);
+
+      document.getElementById('customize-modal').addEventListener('click', (e) => {
+        if (e.target === document.getElementById('customize-modal')) {
+          closeModal();
+        }
+      });
+
+      document.getElementById('customize-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        state.profile = {
+          name: document.getElementById('input-name').value.trim() || defaultProfile.name,
+          location: document.getElementById('input-location').value.trim() || defaultProfile.location,
+          email: document.getElementById('input-email').value.trim() || defaultProfile.email,
+          github: document.getElementById('input-github').value.trim() || defaultProfile.github,
+          linkedin: document.getElementById('input-linkedin').value.trim() || defaultProfile.linkedin
+        };
+        saveState();
+        renderProfile();
+        closeModal();
+        showToast('Profile details updated');
+      });
+
+      document.getElementById('btn-reset-profile').addEventListener('click', () => {
+        state.profile = { ...defaultProfile };
+        saveState();
+        renderProfile();
+        closeModal();
+        showToast('Reset to default profile');
+      });
+
+      document.getElementById('btn-copy-email').addEventListener('click', () => {
+        const emailText = document.getElementById('contact-email').textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(emailText).then(() => {
+            showToast('Email copied to clipboard');
+          }).catch(() => {
+            showToast('Email: ' + emailText);
+          });
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = emailText;
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); } catch (err) {}
+          document.body.removeChild(ta);
+          showToast('Email copied to clipboard');
+        }
+      });
+
+      if (window.emailjs) {
+        try {
+          window.emailjs.init({ publicKey: 'U19TsIu4giUGrLjuc' });
+        } catch (err) {}
+      }
+
+      document.getElementById('contact-form').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const sender = document.getElementById('msg-name').value.trim();
+        const senderEmail = document.getElementById('msg-email').value.trim();
+        const messageText = document.getElementById('msg-body').value.trim();
+        const submitBtn = document.getElementById('btn-send-msg');
+
+        if (!window.emailjs) {
+          showToast('Email service could not load. Please email darshanrzapda@gmail.com directly.');
+          return;
+        }
+
+        submitBtn.disabled = true;
+        const originalHtml = submitBtn.innerHTML;
+        submitBtn.textContent = 'Sending...';
+
+        try {
+          await window.emailjs.send('service_pqc7iqy', 'template_hvlgnqq', {
+            name: sender,
+            from_name: sender,
+            email: senderEmail,
+            from_email: senderEmail,
+            reply_to: senderEmail,
+            message: messageText,
+            title: 'Portfolio Inquiry from ' + sender
+          });
+          document.getElementById('contact-form').reset();
+          showToast('Message sent! Thanks for reaching out, ' + (sender || 'there') + '.');
+        } catch (err) {
+          showToast('Could not send right now. Please email darshanrzapda@gmail.com directly.');
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalHtml;
+          if (window.lucide) window.lucide.createIcons();
+        }
+      });
+
+      // Initial render
+      applyTheme();
+      renderProfile();
+      renderFlow();
+      renderModules();
+      if (window.lucide) window.lucide.createIcons();
+    })();
+  </script>
+</body>
+</html>
